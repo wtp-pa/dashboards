@@ -1,11 +1,32 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-30T18:03:16+00:00",
+  "lastUpdated": "2026-12-07T18:09:15+00:00",
   "source": {
     "name": "PA Independent Fiscal Office",
     "url": "https://www.ifo.state.pa.us/"
   },
   "publications": [
+    {
+      "title": "Natural Gas Production Report: 2026 Q3",
+      "date": "2026-12-03",
+      "url": "https://www.ifo.state.pa.us/releases/982/Natural-Gas-Production-Report-2026-Q3/",
+      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/NGPR_2026_Q3.pdf",
+      "summary": "This document uses data from the Pennsylvania Department of Environmental Protection, the U.S. Energy Information Administration and Natural Gas Intelligence to provide a quarterly update on recent trends in production volume, well counts and average spot prices. ... (Full Report\u2026"
+    },
+    {
+      "title": "PA County Net Migration: 2023 to 2024",
+      "date": "2026-12-02",
+      "url": "https://www.ifo.state.pa.us/releases/981/PA-County-Net-Migration-2023-to-2024/",
+      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/County_Migration_RB_2026_12.pdf",
+      "summary": "This research brief uses IRS tax data to track migration between Pennsylvania counties from 2023 to 2024. The IRS data show relatively strong net migration and adjusted gross income flows to suburban counties. In absolute terms, large net inflows of residents occurred in York (+2\u2026"
+    },
+    {
+      "title": "November 2026 Revenue Update",
+      "date": "2026-12-01",
+      "url": "https://www.ifo.state.pa.us/releases/980/November-2026-Revenue-Update/",
+      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/MRU_2026_11.pdf",
+      "summary": "The Commonwealth collected $3.21 billion in General Fund revenues for November, an increase of $189 million (+6.2%) compared to November 2025. ... (Full Report) - opens in a new tab"
+    },
     {
       "title": "Summary and Analysis of Annual SERS Stress Test Report",
       "date": "2026-11-24",
@@ -19,27 +40,6 @@
       "url": "https://www.ifo.state.pa.us/releases/978/Modest-Out-Migration-Continued-in-2024/",
       "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/IRS_Migration_RB_2026_11.pdf",
       "summary": "This research brief examines IRS tax data to track\u00a0migration\u00a0between states for 2023 to 2024. The IRS data indicate net domestic\u00a0migration\u00a0for Pennsylvania was -7,172 (-0.05% of state population), which ranked 34th across all states. Large net inflows came from border states and \u2026"
-    },
-    {
-      "title": "Pennsylvania Fiscal Outlook: FY 2026-27 to FY 2031-32",
-      "date": "2026-11-12",
-      "url": "https://www.ifo.state.pa.us/releases/977/Pennsylvania-Fiscal-Outlook-FY-2026-27-to-FY-2031-32/",
-      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/Pennsylvania_Fiscal_Outlook_11_2026.pdf",
-      "summary": "The Independent Fiscal Office (IFO) released its five-year Fiscal Outlook . Click the hyperlink above to view the report and presentation. ... (Full Report) - opens in a new tab"
-    },
-    {
-      "title": "Fiscal Outlook Preview",
-      "date": "2026-11-10",
-      "url": "https://www.ifo.state.pa.us/releases/976/Fiscal-Outlook-Preview/",
-      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/Fiscal_Outlook_Budget_Brief_11_2026.pdf",
-      "summary": "The IFO published a one-page preview of its\u00a0annual five-year fiscal outlook that will be released on November 12. Due to a lack of permanent policy changes and higher spending that offsets revenue gains, the fiscal outlook remains\u00a0unchanged after FY 26-27 with deficits ranging fr\u2026"
-    },
-    {
-      "title": "Revenue Estimates for Single Payer Proposal",
-      "date": "2026-11-05",
-      "url": "https://www.ifo.state.pa.us/releases/974/Revenue-Estimates-for-Single-Payer-Proposal/",
-      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/IFO_Response_Letter_October_30_2026.pdf",
-      "summary": "In response to a member request, the IFO provided revenue estimates for certain provisions of HB 2763, entitled The Universal Health Care Act. ... (Full Report) - opens in a new tab"
     }
   ]
 }
