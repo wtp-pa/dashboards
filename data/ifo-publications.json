@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-07T18:09:15+00:00",
+  "lastUpdated": "2026-12-15T00:11:20+00:00",
   "source": {
     "name": "PA Independent Fiscal Office",
     "url": "https://www.ifo.state.pa.us/"
   },
   "publications": [
+    {
+      "title": "2026 Impact Fee Estimate",
+      "date": "2026-12-08",
+      "url": "https://www.ifo.state.pa.us/releases/984/2026-Impact-Fee-Estimate/",
+      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/Impact_Fee_2026_12.pdf",
+      "summary": "This report estimates Impact Fee collections for CY 2026 (remitted April 2027). Estimated collections are $242 million, a decrease of $2 million from the prior year. The minor decrease in collections is due to a decline in new wells drilled and an unchanged fee schedule. ... (Ful\u2026"
+    },
+    {
+      "title": "County Jobs and Wages Update - 2026 Q2",
+      "date": "2026-12-07",
+      "url": "https://www.ifo.state.pa.us/releases/983/County-Jobs-and-Wages-Update---2026-Q2/",
+      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/County_Jobs_and_Wages_Update_RB_2026_12.pdf",
+      "summary": "The 2026 Q2 QCEW update has been posted to the IFO website. The report compares county-level payroll employment and total wages paid to the same period in the prior year. For 2026 Q1 and Q2, the Commonwealth reported a total of $233.3 billion in wages, a +4.0% increase from the s\u2026"
+    },
     {
       "title": "Natural Gas Production Report: 2026 Q3",
       "date": "2026-12-03",
@@ -26,20 +40,6 @@
       "url": "https://www.ifo.state.pa.us/releases/980/November-2026-Revenue-Update/",
       "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/MRU_2026_11.pdf",
       "summary": "The Commonwealth collected $3.21 billion in General Fund revenues for November, an increase of $189 million (+6.2%) compared to November 2025. ... (Full Report) - opens in a new tab"
-    },
-    {
-      "title": "Summary and Analysis of Annual SERS Stress Test Report",
-      "date": "2026-11-24",
-      "url": "https://www.ifo.state.pa.us/releases/979/Summary-and-Analysis-of-Annual-SERS-Stress-Test-Report/",
-      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/SERS_Stress_Test_Impact_Analysis_2026_11.pdf",
-      "summary": "Pursuant to Act 128 of 2020, the IFO issued a report that summarizes results from the State Employee Retirement System\u2019s (SERS) recent stress test report. Based on SERS baseline projections, the IFO projects that over the next 20 years, Commonwealth agencies will use $18.0 billio\u2026"
-    },
-    {
-      "title": "Modest Out-Migration Continued in 2024",
-      "date": "2026-11-23",
-      "url": "https://www.ifo.state.pa.us/releases/978/Modest-Out-Migration-Continued-in-2024/",
-      "pdfUrl": "https://www.ifo.state.pa.us/Resources/Documents/IRS_Migration_RB_2026_11.pdf",
-      "summary": "This research brief examines IRS tax data to track\u00a0migration\u00a0between states for 2023 to 2024. The IRS data indicate net domestic\u00a0migration\u00a0for Pennsylvania was -7,172 (-0.05% of state population), which ranked 34th across all states. Large net inflows came from border states and \u2026"
     }
   ]
 }
