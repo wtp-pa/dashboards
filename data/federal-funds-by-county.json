@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-21",
   "fiscalYear": "FY 2026 (federal)",
   "fiscalYearStart": "2025-10-01",
   "fiscalYearEnd": "2026-09-30",
-  "totalObligationsUSD": 250541745275,
+  "totalObligationsUSD": 252314309013,
   "countyCount": 67,
   "source": {
     "primary": "USAspending.gov",
@@ -16,79 +16,79 @@
     {
       "fips": "42001",
       "name": "Adams County",
-      "totalObligationsUSD": 889757535,
+      "totalObligationsUSD": 891775099,
       "population": 103852,
-      "perCapitaUSD": 8567.55
+      "perCapitaUSD": 8586.98
     },
     {
       "fips": "42003",
       "name": "Allegheny County",
-      "totalObligationsUSD": 28329826056,
+      "totalObligationsUSD": 28378720375,
       "population": 1250578,
-      "perCapitaUSD": 22653.39
+      "perCapitaUSD": 22692.48
     },
     {
       "fips": "42005",
       "name": "Armstrong County",
-      "totalObligationsUSD": 561170407,
+      "totalObligationsUSD": 561499107,
       "population": 65558,
-      "perCapitaUSD": 8559.91
+      "perCapitaUSD": 8564.92
     },
     {
       "fips": "42007",
       "name": "Beaver County",
-      "totalObligationsUSD": 1528959497,
+      "totalObligationsUSD": 1528884397,
       "population": 168215,
-      "perCapitaUSD": 9089.32
+      "perCapitaUSD": 9088.87
     },
     {
       "fips": "42009",
       "name": "Bedford County",
-      "totalObligationsUSD": 404106180,
+      "totalObligationsUSD": 404064477,
       "population": 47577,
-      "perCapitaUSD": 8493.73
+      "perCapitaUSD": 8492.85
     },
     {
       "fips": "42011",
       "name": "Berks County",
-      "totalObligationsUSD": 2940809452,
+      "totalObligationsUSD": 2942946715,
       "population": 428849,
-      "perCapitaUSD": 6857.45
+      "perCapitaUSD": 6862.43
     },
     {
       "fips": "42013",
       "name": "Blair County",
-      "totalObligationsUSD": 1045049050,
+      "totalObligationsUSD": 1045223768,
       "population": 122822,
-      "perCapitaUSD": 8508.65
+      "perCapitaUSD": 8510.07
     },
     {
       "fips": "42015",
       "name": "Bradford County",
-      "totalObligationsUSD": 469939046,
+      "totalObligationsUSD": 470090515,
       "population": 59967,
-      "perCapitaUSD": 7836.63
+      "perCapitaUSD": 7839.15
     },
     {
       "fips": "42017",
       "name": "Bucks County",
-      "totalObligationsUSD": 5364237871,
+      "totalObligationsUSD": 5369780643,
       "population": 646538,
-      "perCapitaUSD": 8296.86
+      "perCapitaUSD": 8305.44
     },
     {
       "fips": "42019",
       "name": "Butler County",
-      "totalObligationsUSD": 1661777001,
+      "totalObligationsUSD": 1661849499,
       "population": 193763,
-      "perCapitaUSD": 8576.34
+      "perCapitaUSD": 8576.71
     },
     {
       "fips": "42021",
       "name": "Cambria County",
-      "totalObligationsUSD": 1734600267,
+      "totalObligationsUSD": 1764967469,
       "population": 133472,
-      "perCapitaUSD": 12995.99
+      "perCapitaUSD": 13223.5
     },
     {
       "fips": "42023",
@@ -100,23 +100,23 @@
     {
       "fips": "42025",
       "name": "Carbon County",
-      "totalObligationsUSD": 530984377,
+      "totalObligationsUSD": 531046437,
       "population": 64749,
-      "perCapitaUSD": 8200.66
+      "perCapitaUSD": 8201.62
     },
     {
       "fips": "42027",
       "name": "Centre County",
-      "totalObligationsUSD": 1938891715,
+      "totalObligationsUSD": 1949271369,
       "population": 158172,
-      "perCapitaUSD": 12258.12
+      "perCapitaUSD": 12323.74
     },
     {
       "fips": "42029",
       "name": "Chester County",
-      "totalObligationsUSD": 4070140725,
+      "totalObligationsUSD": 4086661132,
       "population": 534413,
-      "perCapitaUSD": 7616.1
+      "perCapitaUSD": 7647.01
     },
     {
       "fips": "42031",
@@ -142,37 +142,37 @@
     {
       "fips": "42037",
       "name": "Columbia County",
-      "totalObligationsUSD": 541466522,
+      "totalObligationsUSD": 541504133,
       "population": 64727,
-      "perCapitaUSD": 8365.39
+      "perCapitaUSD": 8365.97
     },
     {
       "fips": "42039",
       "name": "Crawford County",
-      "totalObligationsUSD": 663768107,
+      "totalObligationsUSD": 664126896,
       "population": 83938,
-      "perCapitaUSD": 7907.84
+      "perCapitaUSD": 7912.11
     },
     {
       "fips": "42041",
       "name": "Cumberland County",
-      "totalObligationsUSD": 111778330846,
+      "totalObligationsUSD": 111801734072,
       "population": 259469,
-      "perCapitaUSD": 430796.48
+      "perCapitaUSD": 430886.67
     },
     {
       "fips": "42043",
       "name": "Dauphin County",
-      "totalObligationsUSD": 5795459539,
+      "totalObligationsUSD": 5805093154,
       "population": 286401,
-      "perCapitaUSD": 20235.47
+      "perCapitaUSD": 20269.11
     },
     {
       "fips": "42045",
       "name": "Delaware County",
-      "totalObligationsUSD": 6333637544,
+      "totalObligationsUSD": 6341991078,
       "population": 576830,
-      "perCapitaUSD": 10980.08
+      "perCapitaUSD": 10994.56
     },
     {
       "fips": "42047",
@@ -184,16 +184,16 @@
     {
       "fips": "42049",
       "name": "Erie County",
-      "totalObligationsUSD": 2189485727,
+      "totalObligationsUSD": 2190816704,
       "population": 270876,
-      "perCapitaUSD": 8082.98
+      "perCapitaUSD": 8087.9
     },
     {
       "fips": "42051",
       "name": "Fayette County",
-      "totalObligationsUSD": 1039117612,
+      "totalObligationsUSD": 1039818472,
       "population": 128804,
-      "perCapitaUSD": 8067.43
+      "perCapitaUSD": 8072.87
     },
     {
       "fips": "42053",
@@ -205,16 +205,16 @@
     {
       "fips": "42055",
       "name": "Franklin County",
-      "totalObligationsUSD": 1500428320,
+      "totalObligationsUSD": 1593738687,
       "population": 155932,
-      "perCapitaUSD": 9622.32
+      "perCapitaUSD": 10220.73
     },
     {
       "fips": "42057",
       "name": "Fulton County",
-      "totalObligationsUSD": 121222275,
+      "totalObligationsUSD": 121716141,
       "population": 14556,
-      "perCapitaUSD": 8327.99
+      "perCapitaUSD": 8361.92
     },
     {
       "fips": "42059",
@@ -226,9 +226,9 @@
     {
       "fips": "42061",
       "name": "Huntingdon County",
-      "totalObligationsUSD": 317477861,
+      "totalObligationsUSD": 317484268,
       "population": 44092,
-      "perCapitaUSD": 7200.35
+      "perCapitaUSD": 7200.5
     },
     {
       "fips": "42063",
@@ -240,30 +240,30 @@
     {
       "fips": "42065",
       "name": "Jefferson County",
-      "totalObligationsUSD": 408762866,
+      "totalObligationsUSD": 408763278,
       "population": 44492,
-      "perCapitaUSD": 9187.33
+      "perCapitaUSD": 9187.34
     },
     {
       "fips": "42067",
       "name": "Juniata County",
-      "totalObligationsUSD": 163923741,
+      "totalObligationsUSD": 164471442,
       "population": 23509,
-      "perCapitaUSD": 6972.81
+      "perCapitaUSD": 6996.11
     },
     {
       "fips": "42069",
       "name": "Lackawanna County",
-      "totalObligationsUSD": 1866077668,
+      "totalObligationsUSD": 1869327052,
       "population": 215896,
-      "perCapitaUSD": 8643.41
+      "perCapitaUSD": 8658.46
     },
     {
       "fips": "42071",
       "name": "Lancaster County",
-      "totalObligationsUSD": 3944503114,
+      "totalObligationsUSD": 3953510668,
       "population": 552984,
-      "perCapitaUSD": 7133.12
+      "perCapitaUSD": 7149.41
     },
     {
       "fips": "42073",
@@ -275,44 +275,44 @@
     {
       "fips": "42075",
       "name": "Lebanon County",
-      "totalObligationsUSD": 1108353493,
+      "totalObligationsUSD": 1108616554,
       "population": 143257,
-      "perCapitaUSD": 7736.82
+      "perCapitaUSD": 7738.66
     },
     {
       "fips": "42077",
       "name": "Lehigh County",
-      "totalObligationsUSD": 2782655860,
+      "totalObligationsUSD": 2783504959,
       "population": 374557,
-      "perCapitaUSD": 7429.19
+      "perCapitaUSD": 7431.46
     },
     {
       "fips": "42079",
       "name": "Luzerne County",
-      "totalObligationsUSD": 2950913913,
+      "totalObligationsUSD": 2956435138,
       "population": 325594,
-      "perCapitaUSD": 9063.17
+      "perCapitaUSD": 9080.13
     },
     {
       "fips": "42081",
       "name": "Lycoming County",
-      "totalObligationsUSD": 889500143,
+      "totalObligationsUSD": 889780881,
       "population": 114188,
-      "perCapitaUSD": 7789.79
+      "perCapitaUSD": 7792.25
     },
     {
       "fips": "42083",
       "name": "Mckean County",
-      "totalObligationsUSD": 323591309,
+      "totalObligationsUSD": 324363097,
       "population": 40432,
-      "perCapitaUSD": 8003.35
+      "perCapitaUSD": 8022.44
     },
     {
       "fips": "42085",
       "name": "Mercer County",
-      "totalObligationsUSD": 883689767,
+      "totalObligationsUSD": 884703327,
       "population": 110652,
-      "perCapitaUSD": 7986.21
+      "perCapitaUSD": 7995.37
     },
     {
       "fips": "42087",
@@ -324,51 +324,51 @@
     {
       "fips": "42089",
       "name": "Monroe County",
-      "totalObligationsUSD": 1436777988,
+      "totalObligationsUSD": 1438450457,
       "population": 168327,
-      "perCapitaUSD": 8535.64
+      "perCapitaUSD": 8545.57
     },
     {
       "fips": "42091",
       "name": "Montgomery County",
-      "totalObligationsUSD": 13830522577,
+      "totalObligationsUSD": 14408500787,
       "population": 856553,
-      "perCapitaUSD": 16146.72
+      "perCapitaUSD": 16821.49
     },
     {
       "fips": "42093",
       "name": "Montour County",
-      "totalObligationsUSD": 1930765237,
+      "totalObligationsUSD": 1930867699,
       "population": 18136,
-      "perCapitaUSD": 106460.37
+      "perCapitaUSD": 106466.02
     },
     {
       "fips": "42095",
       "name": "Northampton County",
-      "totalObligationsUSD": 2317067074,
+      "totalObligationsUSD": 2326691521,
       "population": 312951,
-      "perCapitaUSD": 7403.93
+      "perCapitaUSD": 7434.68
     },
     {
       "fips": "42097",
       "name": "Northumberland County",
-      "totalObligationsUSD": 676087535,
+      "totalObligationsUSD": 676267701,
       "population": 91647,
-      "perCapitaUSD": 7377.08
+      "perCapitaUSD": 7379.05
     },
     {
       "fips": "42099",
       "name": "Perry County",
-      "totalObligationsUSD": 337080479,
+      "totalObligationsUSD": 337087521,
       "population": 45842,
-      "perCapitaUSD": 7353.09
+      "perCapitaUSD": 7353.25
     },
     {
       "fips": "42101",
       "name": "Philadelphia County",
-      "totalObligationsUSD": 14347373703,
+      "totalObligationsUSD": 14387250027,
       "population": 1603797,
-      "perCapitaUSD": 8945.88
+      "perCapitaUSD": 8970.74
     },
     {
       "fips": "42103",
@@ -380,16 +380,16 @@
     {
       "fips": "42105",
       "name": "Potter County",
-      "totalObligationsUSD": 138359414,
+      "totalObligationsUSD": 138373214,
       "population": 16396,
-      "perCapitaUSD": 8438.61
+      "perCapitaUSD": 8439.45
     },
     {
       "fips": "42107",
       "name": "Schuylkill County",
-      "totalObligationsUSD": 1085023019,
+      "totalObligationsUSD": 1085313606,
       "population": 143049,
-      "perCapitaUSD": 7584.97
+      "perCapitaUSD": 7587.01
     },
     {
       "fips": "42109",
@@ -401,9 +401,9 @@
     {
       "fips": "42111",
       "name": "Somerset County",
-      "totalObligationsUSD": 588444105,
+      "totalObligationsUSD": 588794370,
       "population": 74129,
-      "perCapitaUSD": 7938.11
+      "perCapitaUSD": 7942.83
     },
     {
       "fips": "42113",
@@ -422,37 +422,37 @@
     {
       "fips": "42117",
       "name": "Tioga County",
-      "totalObligationsUSD": 332732928,
+      "totalObligationsUSD": 332730893,
       "population": 41045,
-      "perCapitaUSD": 8106.54
+      "perCapitaUSD": 8106.49
     },
     {
       "fips": "42119",
       "name": "Union County",
-      "totalObligationsUSD": 276413779,
+      "totalObligationsUSD": 276410139,
       "population": 42681,
-      "perCapitaUSD": 6476.27
+      "perCapitaUSD": 6476.19
     },
     {
       "fips": "42121",
       "name": "Venango County",
-      "totalObligationsUSD": 430864739,
+      "totalObligationsUSD": 431209068,
       "population": 50454,
-      "perCapitaUSD": 8539.75
+      "perCapitaUSD": 8546.58
     },
     {
       "fips": "42123",
       "name": "Warren County",
-      "totalObligationsUSD": 360903521,
+      "totalObligationsUSD": 360916212,
       "population": 38587,
-      "perCapitaUSD": 9352.98
+      "perCapitaUSD": 9353.31
     },
     {
       "fips": "42125",
       "name": "Washington County",
-      "totalObligationsUSD": 1808525466,
+      "totalObligationsUSD": 1828344612,
       "population": 209349,
-      "perCapitaUSD": 8638.81
+      "perCapitaUSD": 8733.48
     },
     {
       "fips": "42127",
@@ -464,9 +464,9 @@
     {
       "fips": "42129",
       "name": "Westmoreland County",
-      "totalObligationsUSD": 2991553034,
+      "totalObligationsUSD": 2994022290,
       "population": 354663,
-      "perCapitaUSD": 8434.92
+      "perCapitaUSD": 8441.88
     },
     {
       "fips": "42131",
@@ -478,9 +478,9 @@
     {
       "fips": "42133",
       "name": "York County",
-      "totalObligationsUSD": 5227983079,
+      "totalObligationsUSD": 6072145701,
       "population": 456438,
-      "perCapitaUSD": 11453.87
+      "perCapitaUSD": 13303.33
     }
   ]
 }
